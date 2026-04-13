@@ -4,18 +4,41 @@
   <title>LegalAI India</title>
 </head>
 <body>
+
   <h1>LegalAI India 🇮🇳</h1>
-  <textarea placeholder="Paste your contract here"></textarea>
+
+  <textarea id="contract" placeholder="Paste your contract here" rows="10" cols="40"></textarea>
+
   <br><br>
+
   <button onclick="analyze()">Analyze</button>
 
-  <p id="result"></p>
+  <pre id="result"></pre>
 
   <script>
     function analyze() {
-      document.getElementById("result").innerText =
-        "⚠️ Risky clause detected: No termination policy";
+      let text = document.getElementById("contract").value.toLowerCase();
+      let result = "";
+
+      if (!text.includes("termination")) {
+        result += "⚠️ Missing termination clause\n";
+      }
+
+      if (!text.includes("payment")) {
+        result += "❌ Payment terms not defined\n";
+      }
+
+      if (!text.includes("notice")) {
+        result += "⚠️ No notice period mentioned\n";
+      }
+
+      if (result === "") {
+        result = "✅ Contract looks good";
+      }
+
+      document.getElementById("result").innerText = result;
     }
   </script>
+
 </body>
 </html>
