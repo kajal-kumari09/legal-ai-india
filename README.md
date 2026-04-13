@@ -1,11 +1,16 @@
-# LegalAI India
+# LegalAI India 🇮🇳
 
-📄 AI Legal Document Generator & Contract Checker
+AI-based tool to analyze contracts and detect missing legal clauses.
 
 ## Features
-- Contract analysis
-- Risk detection
-- Simple legal explanation
+- Detects missing termination clause
+- Identifies payment issues
+- Checks notice period
 
-## Live Demo
-Coming soon...
+## Example
+
+Input:
+This agreement is between Ram and Shyam.
+
+Output:
+⚠️ Missing termination clause
