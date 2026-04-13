@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LegalAI India</title>
+</head>
+<body>
+  <h1>LegalAI India 🇮🇳</h1>
+  <textarea placeholder="Paste your contract here"></textarea>
+  <br><br>
+  <button onclick="analyze()">Analyze</button>
+
+  <p id="result"></p>
+
+  <script>
+    function analyze() {
+      document.getElementById("result").innerText =
+        "⚠️ Risky clause detected: No termination policy";
+    }
+  </script>
+</body>
+</html>
